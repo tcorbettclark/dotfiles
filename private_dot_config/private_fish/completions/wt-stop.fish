@@ -1,0 +1,1 @@
+complete --command wt-stop --no-files

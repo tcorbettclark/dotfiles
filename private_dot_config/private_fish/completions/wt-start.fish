@@ -1,0 +1,1 @@
+complete --command wt-start --argument "(__fish_complete_directories (commandline --current-token))" --description "Workspace name"

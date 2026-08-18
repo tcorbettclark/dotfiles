@@ -1,0 +1,1 @@
+complete --command wt-merge --no-files

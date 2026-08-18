@@ -1,4 +1,4 @@
+Include ~/.ssh/config.d/*
+
 Host *
   IdentityFile ~/.ssh/id_ed25519
-
-Include ~/.ssh/config.d/*

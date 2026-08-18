@@ -1,0 +1,6 @@
+{
+  "ollama-cloud": {
+    "type": "api_key",
+    "key": "$PI_OLLAMA_KEY"
+  }
+}

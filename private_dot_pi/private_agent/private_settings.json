@@ -1,0 +1,21 @@
+{
+  "defaultModel": "glm-5.2",
+  "defaultProvider": "ollama-cloud",
+  "lastChangelogVersion": "0.84.2",
+  "packages": [
+    "npm:pi-ollama-cloud"
+  ],
+  "hideThinkingBlock": false,
+  "defaultThinkingLevel": "high",
+  "theme": "dark",
+  "enabledModels": [
+    "ollama-cloud/deepseek-v4-flash:0731",
+    "ollama-cloud/minimax-m3",
+    "ollama-cloud/glm-5.2",
+    "ollama-cloud/kimi-k3",
+    "ollama-cloud/qwen3.5:397b",
+    "ollama-cloud/gpt-oss:20b",
+    "ollama-cloud/kimi-k2.7-code",
+    "ollama-cloud/glm-5.1"
+  ]
+}
